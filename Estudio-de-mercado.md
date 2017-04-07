@@ -1,4 +1,4 @@
-        Yokai no Enkai    |       Castlevania SOTN             |         Metroid     |          Mecanicas 
+        Yokai no Enkai    |         Castlevania SOTN           |         Metroid     |          Mecanicas 
     --------------------- | -----------------------------------|---------------------|---------------------
               ✔           |               ✔                   |           ✔        | Sistema de dropeo de items
               ✔           |               ✔                   |           ✔        | Sistemas de habilidades especiales
@@ -8,5 +8,7 @@
               ✔           |               ✔                   |           ✔        | Mapa abierto dividido por segmentos
               ✔           |               ✔                   |           X        | Transformaciones
               ✔           |               X                   |           ✔        | Mejora de equipamiento
+              ✔           |               X                   |           X        | Hardcore mode
+
  
              
